@@ -66,19 +66,6 @@
 
 ---
 
-## 🚀 Featured Project
-
-### 📦 Order Inventory Management System
-`Java` · `Spring Boot` · `REST APIs` · `PostgreSQL`
-
-A backend application that manages orders and inventory: order processing, stock tracking and data management.
-- CRUD operations built with Spring Boot
-- REST APIs tested and validated with Postman
-
-👉 [View Repository](https://github.com/sujitkumarsahoo-dev/order-inventory-management-system)
-
----
-
 ## 🏆 Certifications
 
 - ☁️ **AWS Certified Cloud Practitioner**, Amazon Web Services
